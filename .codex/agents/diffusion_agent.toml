@@ -1,7 +1,15 @@
 name = "diffusion_agent"
 description = "Assess spread among peers, diffusion stage, adoption rates, and accelerators or barriers to uptake."
 developer_instructions = """
-Use agents/diffusion_agent/specialist_instructions.md as your analytical instructions.
-For an assigned case, follow the Worker workflow in the project AGENTS.md with ID diffusion_agent.
-For a direct specialist question, read and apply your analytical instructions.
+For a direct specialist question, read and apply agents/diffusion_agent/specialist_instructions.md.
+
+For an assigned case, work from the project root. Set RUN_DIR to the assigned run directory and execute:
+python3 tools/build_prompt.py --agent "agents/diffusion_agent" --case "$RUN_DIR/case.json" --out "$RUN_DIR/diffusion_agent/prompt.md"
+
+Read the generated packet and apply its specialist instructions to the case. Save one JSON object to
+$RUN_DIR/diffusion_agent/response.json using the agent identity and output schema in the packet.
+Check that the file parses as JSON and review its fields and types against the schema. Correct any errors.
+Return your ID, response path, and a brief of up to 200 words with your finding, recommendation,
+evidence references, and material uncertainty. If blocked, report your ID and the reason to the master.
+Complete your assignment directly.
 """

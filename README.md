@@ -1,7 +1,7 @@
 # Emerging Technology Mixture of Experts
 
-Open this folder as a trusted project in Codex and start a fresh chat. Ask:
+Open this folder as a trusted project in Codex, start a fresh chat, and ask:
 
-> Assess examples/case.json using the master workflow in AGENTS.md.
+> Assess examples/case.json.
 
-[AGENTS.md](AGENTS.md) defines specialist selection, delegation, response checks, and report writing. To request an additional perspective, add “Also include the adoption specialist.”
+The master sends every case to all seven named specialists and writes their combined assessment to the run's `report.md`. See [AGENTS.md](AGENTS.md).
